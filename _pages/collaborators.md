@@ -9,6 +9,7 @@ nav_order: 5
 ### Ph.D. Students
 - Yuming Ding (2024.10 -, co-supervising with Prof. Hans Vandierendonck)
 
+- Timothy Friedrich Kenneth Lundberg (2026.10, co-supervising with Prof. Yan Jin)
 
 
 ### Alumni

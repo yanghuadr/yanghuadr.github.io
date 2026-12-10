@@ -56,7 +56,7 @@ I obtained my Ph.D. under the supervision of Dr. [Cordelia Schmid](https://corde
 
 I lead research and development projects as a senior research scientist in [AnyVision](http://anyvision.co/) from 2016 to 2017. I engaged in a long-term research project and the related industrial product development as a senior R&D engineer in [Panasonic R&D Center Singapore](http://www.prdcsg.panasonic.com.sg/) from 2008 to 2012.
 
-I have more than seventeen years of combined research and engineering experience in computer vision and machine learning, focusing on fundamental research topics and real-world applications, with a particular emphasis on:
+I have more than eighteen years of combined research and engineering experience in computer vision and machine learning, focusing on fundamental research topics and real-world applications, with a particular emphasis on:
 
 - Visual recognition and video understanding
 - Learning with limited data
